@@ -1,0 +1,93 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.nav-link {
+    transition: color 1ms ease, background-color 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+nav a.active {
+    font-weight: bold;
+    border-bottom: 2px solid #2563eb;
+}
+
+.modal .modal-body img {
+    width: 100%;
+    /* gambar memenuhi lebar modal body */
+    height: auto;
+    /* tinggi menyesuaikan proporsional */
+    object-fit: cover;
+    /* opsional: biar rapi */
+    border-radius: 5px;
+    /* opsional: biar lebih halus */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+    /* Membalik warna putih jadi hitam */
+}
+
+.marquee-wrapper {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.marquee-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: marquee 30s linear infinite;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #333;
+}
+
+.marquee-text.reverse {
+    animation: marquee-reverse 28s linear infinite;
+}
+
+.marquee-text:hover {
+    animation-play-state: paused;
+}
+
+/* arah kiri */
+@keyframes marquee {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* arah kanan */
+@keyframes marquee-reverse {
+    0% {
+        transform: translateX(-50%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+html {
+    scroll-behavior: smooth;
+}
